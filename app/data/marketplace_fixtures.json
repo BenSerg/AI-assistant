@@ -1,0 +1,250 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "Беспроводные наушники",
+      "category": "Электроника",
+      "price_rub": 3490,
+      "stock": 12,
+      "description": "Bluetooth 5.3, до 30 часов с кейсом"
+    },
+    {
+      "id": "P002",
+      "name": "Проводные наушники",
+      "category": "Электроника",
+      "price_rub": 990,
+      "stock": 0,
+      "description": "Разъём 3,5 мм, встроенный микрофон"
+    },
+    {
+      "id": "P003",
+      "name": "Портативная колонка",
+      "category": "Электроника",
+      "price_rub": 2790,
+      "stock": 8,
+      "description": "Мощность 10 Вт, защита IPX7"
+    },
+    {
+      "id": "P004",
+      "name": "Внешний аккумулятор",
+      "category": "Электроника",
+      "price_rub": 2290,
+      "stock": 18,
+      "description": "10 000 мА·ч, USB-C"
+    },
+    {
+      "id": "P005",
+      "name": "Кабель USB-C",
+      "category": "Электроника",
+      "price_rub": 490,
+      "stock": 40,
+      "description": "Длина 1 м, мощность до 60 Вт"
+    },
+    {
+      "id": "P006",
+      "name": "Настольная лампа",
+      "category": "Для дома",
+      "price_rub": 1990,
+      "stock": 10,
+      "description": "Три уровня яркости, питание от USB"
+    },
+    {
+      "id": "P007",
+      "name": "Термокружка",
+      "category": "Для дома",
+      "price_rub": 1290,
+      "stock": 15,
+      "description": "450 мл, нержавеющая сталь"
+    },
+    {
+      "id": "P008",
+      "name": "Контейнер для еды",
+      "category": "Для дома",
+      "price_rub": 690,
+      "stock": 20,
+      "description": "900 мл, герметичная крышка"
+    },
+    {
+      "id": "P009",
+      "name": "Кухонные весы",
+      "category": "Для дома",
+      "price_rub": 1090,
+      "stock": 7,
+      "description": "До 5 кг, шаг 1 г"
+    },
+    {
+      "id": "P010",
+      "name": "Увлажнитель воздуха",
+      "category": "Для дома",
+      "price_rub": 3190,
+      "stock": 0,
+      "description": "Резервуар 2 л, автоматическое отключение"
+    },
+    {
+      "id": "P011",
+      "name": "Рюкзак городской",
+      "category": "Спорт и отдых",
+      "price_rub": 2890,
+      "stock": 9,
+      "description": "20 л, отделение для ноутбука 15″"
+    },
+    {
+      "id": "P012",
+      "name": "Рюкзак туристический",
+      "category": "Спорт и отдых",
+      "price_rub": 5490,
+      "stock": 5,
+      "description": "40 л, поясной ремень"
+    },
+    {
+      "id": "P013",
+      "name": "Коврик для йоги",
+      "category": "Спорт и отдых",
+      "price_rub": 1590,
+      "stock": 13,
+      "description": "183 × 61 см, толщина 6 мм"
+    },
+    {
+      "id": "P014",
+      "name": "Бутылка для воды",
+      "category": "Спорт и отдых",
+      "price_rub": 790,
+      "stock": 22,
+      "description": "750 мл, корпус из тритана"
+    },
+    {
+      "id": "P015",
+      "name": "Фонарь налобный",
+      "category": "Спорт и отдых",
+      "price_rub": 1390,
+      "stock": 11,
+      "description": "200 лм, три режима свечения"
+    }
+  ],
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Анна Смирнова",
+      "email": "anna@example.com"
+    },
+    {
+      "id": "C002",
+      "name": "Иван Петров",
+      "email": "ivan@example.com"
+    }
+  ],
+  "orders": [
+    {
+      "id": "O001",
+      "customer_id": "C001",
+      "status": "delivered",
+      "created_at": "2026-12-01",
+      "items": [
+        {
+          "product_id": "P001",
+          "quantity": 1,
+          "unit_price_rub": 3490
+        },
+        {
+          "product_id": "P005",
+          "quantity": 2,
+          "unit_price_rub": 490
+        }
+      ]
+    },
+    {
+      "id": "O002",
+      "customer_id": "C002",
+      "status": "shipped",
+      "created_at": "2026-12-02",
+      "items": [
+        {
+          "product_id": "P011",
+          "quantity": 1,
+          "unit_price_rub": 2890
+        },
+        {
+          "product_id": "P014",
+          "quantity": 2,
+          "unit_price_rub": 790
+        }
+      ]
+    },
+    {
+      "id": "O003",
+      "customer_id": "C001",
+      "status": "processing",
+      "created_at": "2026-12-03",
+      "items": [
+        {
+          "product_id": "P006",
+          "quantity": 1,
+          "unit_price_rub": 1990
+        }
+      ]
+    },
+    {
+      "id": "O004",
+      "customer_id": "C002",
+      "status": "cancelled",
+      "created_at": "2026-12-04",
+      "items": [
+        {
+          "product_id": "P012",
+          "quantity": 1,
+          "unit_price_rub": 5490
+        }
+      ]
+    },
+    {
+      "id": "O005",
+      "customer_id": "C001",
+      "status": "ready_for_pickup",
+      "created_at": "2026-12-05",
+      "items": [
+        {
+          "product_id": "P007",
+          "quantity": 2,
+          "unit_price_rub": 1290
+        },
+        {
+          "product_id": "P008",
+          "quantity": 1,
+          "unit_price_rub": 690
+        }
+      ]
+    }
+  ],
+  "marketplace_rules": [
+    {
+      "id": "R001",
+      "title": "Доставка",
+      "text": "Плановый срок доставки указан при оформлении заказа. При задержке можно обратиться к оператору."
+    },
+    {
+      "id": "R002",
+      "title": "Получение заказа",
+      "text": "Пункт выдачи хранит заказ 5 календарных дней после поступления. Для получения назовите код выдачи."
+    },
+    {
+      "id": "R003",
+      "title": "Возврат товара",
+      "text": "Запрос на возврат можно подать через раздел заказов в течение 14 календарных дней после получения."
+    },
+    {
+      "id": "R004",
+      "title": "Отмена заказа",
+      "text": "Заказ можно отменить, пока он находится в обработке. Если заказ уже отправлен, обратитесь к оператору."
+    },
+    {
+      "id": "R005",
+      "title": "Доступ к заказам",
+      "text": "Покупатель может получить статус только своих заказов."
+    },
+    {
+      "id": "R006",
+      "title": "Связь с оператором",
+      "text": "Оператор помогает при задержке доставки, проблемах с оплатой и спорных возвратах."
+    }
+  ]
+}

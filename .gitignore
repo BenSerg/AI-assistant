@@ -1,0 +1,30 @@
+# Секреты и локальные настройки
+.env
+.env.*
+!/.env.example
+.envrc
+*.pem
+*.key
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDE и локальные артефакты
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/evals/results.json
+/tests.zip

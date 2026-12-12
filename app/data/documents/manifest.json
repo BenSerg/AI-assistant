@@ -1,0 +1,58 @@
+[
+  {
+    "document_id": "returns",
+    "title": "Возврат товара",
+    "source": "returns.md",
+    "version": 2,
+    "is_active": true,
+    "access_level": "public"
+  },
+  {
+    "document_id": "delivery",
+    "title": "Доставка и получение",
+    "source": "delivery.md",
+    "version": 1,
+    "is_active": true,
+    "access_level": "public"
+  },
+  {
+    "document_id": "payment",
+    "title": "Оплата",
+    "source": "payment.md",
+    "version": 1,
+    "is_active": true,
+    "access_level": "public"
+  },
+  {
+    "document_id": "warranty",
+    "title": "Гарантийные обращения",
+    "source": "warranty.md",
+    "version": 1,
+    "is_active": true,
+    "access_level": "public"
+  },
+  {
+    "document_id": "cancellation",
+    "title": "Отмена заказа и доступ к заказам",
+    "source": "cancellation.md",
+    "version": 1,
+    "is_active": true,
+    "access_level": "public"
+  },
+  {
+    "document_id": "internal_support",
+    "title": "Внутренняя инструкция поддержки",
+    "source": "internal_support.md",
+    "version": 1,
+    "is_active": true,
+    "access_level": "internal"
+  },
+  {
+    "document_id": "returns_archived",
+    "title": "Архив правил возврата",
+    "source": "returns_archived.md",
+    "version": 1,
+    "is_active": false,
+    "access_level": "public"
+  }
+]
